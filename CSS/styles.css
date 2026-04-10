@@ -221,7 +221,9 @@ aside p {
 }
 .table-2, .table-2 td, .table-2 textarea, .table-2 tr {
     border: none;
-    width: 100%;
+    width: 70%;
+    /*display: flex;
+    flex-wrap: wrap;*/
 }
 .table-2, .table-2 td {
     padding: 15px;
@@ -268,8 +270,8 @@ td:nth-child(2) {
     display: none;
 }
 .footer {
-    background-color: var(--brown);
-    color: var(--green);
+    background-color: var(--red);
+    color: white;
     font-weight: bold;
     text-align: center;
     padding: 10px;
@@ -308,6 +310,17 @@ td:nth-child(2) {
             "aside"
             "footer";
     }
+}
+@media only screen and (max-width: 1385px) {
+    [class*="col-"] {
+        width: 100%;}
+        .table-2, .table-2 td, .table-2 textarea, .table-2 tr {
+            display: block;
+            width: 100%;
+        }
+        .table-2 td:nth-child(2) {
+            display: none;
+        }
 }
 hr {
     color: var(--green);
